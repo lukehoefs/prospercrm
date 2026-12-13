@@ -13,6 +13,7 @@ import {
   X,
   Search,
   Plus,
+  Network,
 } from 'lucide-react';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
@@ -28,10 +29,17 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
     { name: 'Brands', href: '/leads', icon: Building2 },
     { name: 'Quotes', href: '/quotes', icon: FileText },
     { name: 'Orders', href: '/orders', icon: ShoppingCart },
+    { name: 'Network', href: '/network', icon: Network },
     { name: 'Settings', href: '/settings', icon: Settings },
   ];
 
   const isRecord = pathname.startsWith('/leads/') && pathname !== '/leads';
+
+  // The customer portal and the partner workspace are outside Command: they
+  // bring their own Prosper-brand chrome.
+  if (pathname.startsWith('/portal') || pathname.startsWith('/partner')) {
+    return <>{children}</>;
+  }
 
   return (
     <div className="flex min-h-screen flex-col bg-background md:flex-row">

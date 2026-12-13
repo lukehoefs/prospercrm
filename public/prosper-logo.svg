@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100" role="img" aria-label="Prosper Manufacturing">
+  <defs>
+    <clipPath id="globeClip">
+      <circle cx="50" cy="50" r="48" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#globeClip)" fill="#1E5BFF">
+    <path d="M 0 0 L 100 0 L 100 18 Q 75 24, 50 18 Q 25 12, 0 18 Z" />
+    <path d="M 0 26 Q 25 20, 50 26 Q 75 32, 100 26 L 100 38 Q 75 44, 50 38 Q 25 32, 0 38 Z" />
+    <path d="M 0 46 Q 25 40, 50 46 Q 75 52, 100 46 L 100 58 Q 75 64, 50 58 Q 25 52, 0 58 Z" />
+    <path d="M 0 66 Q 25 60, 50 66 Q 75 72, 100 66 L 100 78 Q 75 84, 50 78 Q 25 72, 0 78 Z" />
+    <path d="M 0 86 Q 25 80, 50 86 Q 75 92, 100 86 L 100 100 L 0 100 Z" />
+  </g>
+  <g font-family="Blinker, ui-sans-serif, system-ui, sans-serif" fill="#0B1F3A">
+    <text x="120" y="50" font-size="38" font-weight="800" letter-spacing="-0.5">PROSPER</text>
+    <text x="120" y="80" font-size="18" font-weight="500" letter-spacing="6">MANUFACTURING</text>
+  </g>
+</svg>
